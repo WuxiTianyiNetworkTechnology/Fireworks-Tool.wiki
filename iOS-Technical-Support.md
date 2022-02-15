@@ -1,6 +1,6 @@
-## YB-PeaceHotel iOS Technical Support
+## Fireworks Tool iOS Technical Support
 
-If you have questions about using the YB-PeaceHotel, please contact us at ybpeacehotel42@gmail.com
+If you have questions about using the Fireworks Tool, please contact us at ybpeacehotel42@gmail.com
 
 We will respond to your question as soon as possible.
 
